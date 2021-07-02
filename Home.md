@@ -6,28 +6,6 @@
 <br>
 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨
 
-# ❓ FAQ
-## Как восстановить Microsoft Store?
-Выполните команду в PowerShell (нажмите по команде справа чтобы скопировать):
-```powershell
-Get-AppXPackage *WindowsStore* -AllUsers | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register “$($_.InstallLocation)\AppXManifest.xml”}
-```
-## Как восстановить Windows Terminal?
-Выполните команду в PowerShell (нажмите по команде справа чтобы скопировать):
-```powershell
-Get-AppXPackage *WindowsTerminal* -AllUsers | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register “$($_.InstallLocation)\AppXManifest.xml”}
-```
-## Как восстановить Notepad (Блокнот)?
-Выполните команду в PowerShell (нажмите по команде справа чтобы скопировать):
-```powershell
-Get-AppXPackage *Notepad* -AllUsers | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register “$($_.InstallLocation)\AppXManifest.xml”}
-```
-## Как удалить все встроенные UWP приложения?
-Выполните команду в PowerShell (нажмите по команде справа чтобы скопировать):
-```powershell
-Get-AppxPackage | Remove-AppxPackage
- ```
-
 ## Как исправить кракозябры?
 <a href="https://user-images.githubusercontent.com/86190960/122917450-b57e2480-d366-11eb-9e2b-96925e556b59.png"><img src="https://i.ibb.co/DWHgjcw/image.png" alt="image" border="0"></a>
 
