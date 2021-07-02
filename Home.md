@@ -5,13 +5,6 @@
 <br>
 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨 🟦🟨
 
-# 🔗 Полезные ссылки
-https://ab57.ru/cmdlist.html
-
-https://renenyffenegger.ch/notes/Windows/
-
-https://admx.help/
-
 # 🖼 Обои
 Windows 11: https://1drv.ms/f/s!AhusSLWjGpTDhBpVw3iu3wpvNCh4
 
