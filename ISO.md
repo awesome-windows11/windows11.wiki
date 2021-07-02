@@ -1,4 +1,4 @@
-# Содержание
+# 💿 Содержание
 1. [Windows 11](#windows-11)
 2. [Windows 10](#windows-10)
 # Windows 11
