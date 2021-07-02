@@ -1,4 +1,4 @@
-https://ab57.ru/cmdlist.html
+🔗 https://ab57.ru/cmdlist.html
 
 https://renenyffenegger.ch/notes/Windows/
 
