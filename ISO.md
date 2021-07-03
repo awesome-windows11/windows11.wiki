@@ -63,4 +63,4 @@ SHA256: 6911E839448FA999B07C321FC70E7408FE122214F5C4E80A9CCC64D22D0D85EA
 SHA1: 78AA5FA0FD332EE0822EF5A533CD2CFE12333274
 BLAKE2sp: 5D466AA27BF7DFAE1CC781A381AB03688049AC71B87603F6619FE2B2A5AC105D
 ```
-(<a href="https://ibb.co/2KnGwtm"><img src="https://i.ibb.co/88K1J5T/image.png" alt="image" border="0"></a>)
+<a href="https://ibb.co/2KnGwtm"><img src="https://i.ibb.co/88K1J5T/image.png" alt="image" border="0"></a>
