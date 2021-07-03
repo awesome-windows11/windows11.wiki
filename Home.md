@@ -12,4 +12,4 @@
 ⬇️ Скачать все скрипты: https://github.com/windows11help/windows11/archive/refs/heads/main.zip
 # Содержание
 ### [🛠 Твики](https://github.com/awesome-windows11/windows11/wiki/Tweaks)
-### [❓ FAQ] (https://github.com/awesome-windows11/windows11/wiki/FAQ)
+### [❓ FAQ](https://github.com/awesome-windows11/windows11/wiki/FAQ)
