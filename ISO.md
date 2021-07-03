@@ -32,23 +32,6 @@ CRC32: D4A3066C
 MD5: 48B5A87F6A690A1A0FD8F278805464DD
 SHA-1: F68069544E5ADCFBDE12F9D75EC95A98AC880010
 ```
-### [Win11-IoT-Ent-x64-Mini 21996.1_en_xlx-v2.iso](https://disk.yandex.ru/d/jGImk2A0VZMJkg)
-LITE ВЕРСИЯ ОТ РУССКИХ
-```
-CRC32: A1D9712E
-MD5: 98E47384904915BEE110F365D5A9AF2C
-SHA-1: 71E046A362ACF22F7027750C4267DB9EB9CA198A
-```
-
-Исправлено:
-- По ПКМ теперь можно создать текстовый файл.
-- В параметрах теперь отображается:
-- Edition Windows 11 IoT Enterprise
-- В сборке две версии - mini & micro, обе без магазина, обе только En
-- 
-Удалено:
-- Новое меню пуск
-- Все Metro приложения
 # Windows 10
 ## Win10_20H2_English_x64.iso
 ```
