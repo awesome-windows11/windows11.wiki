@@ -3,14 +3,7 @@
 | -- | --- | --- |
 | [Windows 11 все версии](https://1drv.ms/f/s!AhusSLWjGpTDcPvNnLrN21TjXc0) | Размер: `4874553344` байта (`4648` МиБ) <br> CRC32: `48B651E0` <br> CRC64: `92A6B5F8D18A819D` <br> MD5: `179BFE07F7050093EE595DDD85A30201` <br> SHA1: `3B6DA9194BA303AC7DBBF2E521716C809500919C` <br> SHA256: `B8426650C24A765C24083597A1EBA48D9164802BD273B678C4FEFE2A6DA60DCB` <br> BLAKE2sp: `8BBEAC022C2B41EFC05EAE24AA465B6AABB61B80FBA6624CA83FD5EEA48F1A15`
 | [Windows 11 21996.1](https://yandex.ru/search/?text=3B6DA9194BA303AC7DBBF2E521716C809500919C&lr=213)
-
-### [WIN11.iso](https://drive.google.com/file/d/135NL5hZD-5DTWDXTCgBkcxE-U6MWyLnr/view)
-ПАТЧ 3 ОТ РУССКИХ, ЗАМЕНЁН ТОЛЬКО ОДИН ФАЙЛ appraiserres.dll - ОБРАЗ ИСКЛЮЧИТЕЛЬНО ДЛЯ ЧИСТОЙ УСТАНОВКИ
-```
-CRC32: D4A3066C
-MD5: 48B5A87F6A690A1A0FD8F278805464DD
-SHA-1: F68069544E5ADCFBDE12F9D75EC95A98AC880010
-```
+| [WIN11.iso](https://drive.google.com/file/d/135NL5hZD-5DTWDXTCgBkcxE-U6MWyLnr/view) | CRC32: `D4A3066C` <br> MD5: `48B5A87F6A690A1A0FD8F278805464DD` <br> SHA-1: `F68069544E5ADCFBDE12F9D75EC95A98AC880010` | ПАТЧ 3 ОТ РУССКИХ, ЗАМЕНЁН ТОЛЬКО ОДИН ФАЙЛ appraiserres.dll - ОБРАЗ ИСКЛЮЧИТЕЛЬНО ДЛЯ ЧИСТОЙ УСТАНОВКИ |
 
 ## Windows 10
 ### Win10_20H2_English_x64.iso
