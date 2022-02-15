@@ -6,7 +6,7 @@
 
 ## Windows 10
 | Название | Хэш | Описание |
-| -- | ------- | --- |
+| -- | --- | --- |
 | Win10_20H2_English_x64.iso | Size: 6011506 КБ (5.73 ГБ) <br> CRC32: `23717768` <br> CRC64: `3C5D816E0EA91787` <br> SHA256: `E793F3C94D075B1AA710EC8D462CEE77FDE82CAF400D143D68036F72C12D9A7E` <br> SHA1: `30DD6A48DFEA77C37E51573BCB75BE4EDD6FEBFF` <br> BLAKE2sp: `BEAE1CB28A2BC2EC9410352AD976D744A935956501B5DE26160ECC22C7359B5F` | ![image](https://user-images.githubusercontent.com/86190960/124672604-fd9d5b00-debf-11eb-92a4-6eb1aa883a0b.png) |
 
 ### Win10_20H2_v2_English_x64.iso
