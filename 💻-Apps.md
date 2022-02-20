@@ -13,7 +13,7 @@ http://forum.ru-board.com/topic.cgi?forum=2&topic=5559
 ```powershell
 winget install 7zip ; winget install steam ; winget install git ; winget install Terminal
 ```
-
+https://github.com/awesome-windows11/windows11/releases/tag/99
 | Название | 
 | ---- |
 | ![image](https://user-images.githubusercontent.com/86190960/124669713-849c0480-debb-11eb-8da8-58ed039128c9.png)[Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
