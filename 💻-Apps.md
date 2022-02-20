@@ -22,3 +22,4 @@ winget install 7zip ; winget install steam ; winget install git ; winget install
 | [qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
 | [Windows Update Manager for Windows](https://github.com/DavidXanatos/wumgr)
 | [Chrlauncher Chromium](https://github.com/henrypp/chrlauncher)
+| [Browser Portable sourceforge.net](https://sourceforge.net/projects/portableapps/files/)
