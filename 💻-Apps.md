@@ -23,3 +23,4 @@ winget install 7zip ; winget install steam ; winget install git ; winget install
 | [Windows Update Manager for Windows](https://github.com/DavidXanatos/wumgr)
 | [Chrlauncher Chromium](https://github.com/henrypp/chrlauncher)
 | [Browser Portable sourceforge.net](https://sourceforge.net/projects/portableapps/files/)
+| [Browser Portable portapps.io](https://portapps.io/apps/)
