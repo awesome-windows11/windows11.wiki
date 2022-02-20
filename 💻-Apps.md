@@ -24,3 +24,4 @@ winget install 7zip ; winget install steam ; winget install git ; winget install
 | [Chrlauncher Chromium](https://github.com/henrypp/chrlauncher)
 | [Browser Portable sourceforge.net](https://sourceforge.net/projects/portableapps/files/)
 | [Browser Portable portapps.io](https://portapps.io/apps/)
+| [Effect8](http://effect8.ru/)
