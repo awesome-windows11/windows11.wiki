@@ -18,11 +18,7 @@ winget install 7zip ; winget install steam ; winget install git ; winget install
 | ---- |
 | ![image](https://user-images.githubusercontent.com/86190960/124669713-849c0480-debb-11eb-8da8-58ed039128c9.png)[Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
 | ![image](https://user-images.githubusercontent.com/86190960/124670072-202d7500-debc-11eb-9af6-1205e192cf7a.png)[Snappy Driver Installer](https://sdi-tool.org/download/)
-
-### ![image](https://user-images.githubusercontent.com/86190960/124670250-5f5bc600-debc-11eb-8df0-062edc22f2e0.png)[Defender Control](https://www.sordum.org/downloads/?st-defender-control)
-
-### [qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
-
-### [Windows Update Manager for Windows](https://github.com/DavidXanatos/wumgr)
-
-### [Chrlauncher Chromium](https://github.com/henrypp/chrlauncher)
+| ![image](https://user-images.githubusercontent.com/86190960/124670250-5f5bc600-debc-11eb-8df0-062edc22f2e0.png)[Defender Control](https://www.sordum.org/downloads/?st-defender-control)
+| [qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
+| [Windows Update Manager for Windows](https://github.com/DavidXanatos/wumgr)
+| [Chrlauncher Chromium](https://github.com/henrypp/chrlauncher)
