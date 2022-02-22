@@ -25,3 +25,4 @@ https://github.com/awesome-windows11/windows11/releases/tag/99
 | [Browser Portable sourceforge.net](https://sourceforge.net/projects/portableapps/files/)
 | [Browser Portable portapps.io](https://portapps.io/apps/)
 | [Effect8](http://effect8.ru/)
+| [Spyware Browsers](https://spyware.neocities.org/articles/browsers.html)
