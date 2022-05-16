@@ -2,6 +2,7 @@
 - https://github.com/haithamaouati/BypassWin11
 - https://github.com/shirooo39/Windows-11-Bypass
 - https://github.com/rushiranpise/win11devbypass
+- https://github.com/FrancescoDiSalesGithub/TPM-windows11-hack
 
 Для установки Windows 11 нужно чтобы в UEFI материнской плате было включено две эти опции. Кроме того у вас должен быть режим UEFI, а не Legacy (как по мне все современные платы уже на УЕФИ).
 <br>
