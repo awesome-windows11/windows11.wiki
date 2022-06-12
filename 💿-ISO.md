@@ -10,6 +10,7 @@ https://sha1.rg-adguard.net
 ## Windows 10
 ### Win10_20H2_English_x64.iso (19042.508)
 120.2212.31.0
+<br>
 Size: `6011506` KB (5.73 GB)
 - CRC32: `23717768`
 - CRC64: `3C5D816E0EA91787`
@@ -19,6 +20,7 @@ Size: `6011506` KB (5.73 GB)
 
 ### Win10_20H2_v2_English_x64.iso (19042.631)
 120.2212.31.0
+<br>
 Size: `6076022` KB (5.79 GB)
 - CRC32: `D2ECE95D`
 - CRC64: `42D24090E24C2C5C`
@@ -28,6 +30,7 @@ Size: `6076022` KB (5.79 GB)
 
 ### Win10_21H1_English_x64.iso (19043.928
 120.2212.551.0
+<br>
 Size: 5824122880 byte (5.42 GB)
 - CRC32: `8B134636`
 - CRC64: `122372D85DACF007`
