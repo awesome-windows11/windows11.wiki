@@ -6,6 +6,8 @@ https://sha1.rg-adguard.net
 https://www.heidoc.net/php/myvsdump_directory.php?letter=W
 <br>
 https://files.rg-adguard.net/version/f0bd8307-d897-ef77-dbd6-216fefbe94c5
+<br>
+https://github.com/AndrewRathbun/VanillaWindowsReference
 
 ## Windows 10
 ### Win10_20H2_English_x64.iso (19042.508)
