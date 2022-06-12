@@ -1,5 +1,7 @@
 # Check hash:
 https://msdn.rg-adguard.net
+<br>
+https://sha1.rg-adguard.net
 
 | Name | HASH | Description |
 | -- | ------- | --- |
