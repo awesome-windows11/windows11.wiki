@@ -19,6 +19,7 @@ G-Hub: https://www.logitechg.com/ru-ru/innovation/g-hub.html
 
 http://forum.ru-board.com/topic.cgi?forum=2&topic=5559
 </details>
+</details>
 
 ### Install My Apps:
 ```powershell
