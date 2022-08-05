@@ -21,12 +21,6 @@ http://forum.ru-board.com/topic.cgi?forum=2&topic=5559
 </details>
 </details>
 
-[Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
-<br>
-[Snappy Driver Installer](https://sdi-tool.org/download/)
-<br>
-[qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
-
 <details><summary><b>💾 Hash</b></summary>
 Hash files are commonly used as a method of verifying file size. This process is called check-sum verification. When a file is sent over a network, it must be broken into small pieces and reassembled after it reaches its destination. In this situation the hash number represents the size of the data in a file. The hash can then be used as a tool for validating the entire file was successfully transmitted over the network.
 
@@ -73,3 +67,9 @@ https://www.softpedia.com/get/System/System-Miscellaneous/Left-Mouse-Button-Fix.
  Is a sandbox-based isolation software for 32-bit and 64-bit Windows NT-based operating systems. It creates a sandbox-like isolated operating environment in which applications can be run or installed without permanently modifying local & mapped drives or the windows registry. An isolated virtual environment allows controlled testing of untrusted programs and web surfing.
   
 </details>
+
+[Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
+<br>
+[Snappy Driver Installer](https://sdi-tool.org/download/)
+<br>
+[qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
