@@ -21,10 +21,6 @@ http://forum.ru-board.com/topic.cgi?forum=2&topic=5559
 </details>
 </details>
 
-### Install My Apps:
-```powershell
-winget install 7zip ; winget install steam ; winget install git ; winget install Terminal
-```
 https://github.com/awesome-windows11/windows11/releases/tag/99
 
 [Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
