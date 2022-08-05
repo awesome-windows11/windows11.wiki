@@ -73,6 +73,6 @@ PaintNet: https://www.dotpdn.com/downloads/pdn.html
 <br>
 Snappy Driver Installer: https://sdi-tool.org/download
 <br>
-QBittorrent: https://portableapps.com/apps/internet/qbittorrent_portable
+qBittorrent: https://portableapps.com/apps/internet/qbittorrent_portable
 <br>
 G-Hub: https://www.logitechg.com/ru-ru/innovation/g-hub.html
