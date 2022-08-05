@@ -58,7 +58,7 @@ A cryptographic hash such as MD5, SHA1, SHA256, or Keccak, has many more require
 
 </details>
 
-<details><summary><h3>Double-click mouse fix</h3></summary>
+<details><summary><b>Double-click mouse fix</b></summary>
   
 # Проверка
 https://alexbruni.ru/checkmouse
