@@ -6,7 +6,7 @@ Windows Media Player: https://apps.microsoft.com/store/detail/windows-media-play
 
 G-Hub: https://www.logitechg.com/ru-ru/innovation/g-hub.html
 
-<details><summary><h3>🔓 Activators</h3></summary>
+<details><summary><b>🔓 Activators</b></summary>
   
 ### <a target="_blank" href="https://github.com/awesome-windows11/windows11/releases/tag/99">🔓 Activator by Ratiborus</a>
 В AAct все операции с активацией, с лицензиями, выполняются с помощью стандартных скриптов slmgr.vbs и ospp.vbs, уж их то даже самый ненормальный антивирусник не заподозрит в "троянстве".
@@ -33,7 +33,7 @@ https://github.com/awesome-windows11/windows11/releases/tag/99
 <br>
 [qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
 
-<details><summary><h3>💾 Hash</h3></summary>
+<details><summary><b>💾 Hash</b></summary>
 Hash files are commonly used as a method of verifying file size. This process is called check-sum verification. When a file is sent over a network, it must be broken into small pieces and reassembled after it reaches its destination. In this situation the hash number represents the size of the data in a file. The hash can then be used as a tool for validating the entire file was successfully transmitted over the network.
 
 Hashes cannot be reversed, so simply knowing the result of a file’s hash from a hashing algorithm does not allow you to reconstruct the file’s contents. What it does allow you to do, however, is determine whether two files are identical or not without knowing anything about their contents.
@@ -71,7 +71,7 @@ https://www.clickfix.cf
 https://www.softpedia.com/get/System/System-Miscellaneous/Left-Mouse-Button-Fix.shtml
 </details>
 
-<details><summary><h3>🔐 Security</h3></summary>
+<details><summary><b>🔐 Security</b></summary>
 
  ### [<img width=20px src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png"></img> VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
