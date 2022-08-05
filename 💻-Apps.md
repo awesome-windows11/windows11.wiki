@@ -1,10 +1,11 @@
 <a href="https://www.sordum.org/13075/url-disabler-v1-1"><img src="https://www.sordum.org/wp-content/uploads/2020/10/url_disabler_block_url.png" width="300"></a>
 
+<details><summary><b>🎨 Media</b></summary>
+
 Open `.ogg` file: https://apps.microsoft.com/store/detail/web-media-extensions/9N5TDP8VCMHS
 <br>
 Windows Media Player: https://apps.microsoft.com/store/detail/windows-media-player/9WZDNCRFJ3PT
-
-G-Hub: https://www.logitechg.com/ru-ru/innovation/g-hub.html
+</details>
 
 <details><summary><b>🔓 Activators</b></summary>
   
@@ -59,7 +60,7 @@ https://www.clickfix.cf
 https://www.softpedia.com/get/System/System-Miscellaneous/Left-Mouse-Button-Fix.shtml
 </details>
 
-<details><summary><b>🔐 Security</b></summary>
+<details><summary><b>🔐 Security (Virtual Drive ISO)</b></summary>
 
  ### [<img width=20px src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png"></img> VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
@@ -68,8 +69,10 @@ https://www.softpedia.com/get/System/System-Miscellaneous/Left-Mouse-Button-Fix.
   
 </details>
 
-[Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
+PaintNet: https://www.dotpdn.com/downloads/pdn.html
 <br>
-[Snappy Driver Installer](https://sdi-tool.org/download/)
+Snappy Driver Installer: https://sdi-tool.org/download
 <br>
-[qBittorrent Portable](https://portableapps.com/apps/internet/qbittorrent_portable)
+QBittorrent: https://portableapps.com/apps/internet/qbittorrent_portable
+<br>
+G-Hub: https://www.logitechg.com/ru-ru/innovation/g-hub.html
