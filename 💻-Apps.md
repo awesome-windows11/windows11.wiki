@@ -21,8 +21,6 @@ http://forum.ru-board.com/topic.cgi?forum=2&topic=5559
 </details>
 </details>
 
-https://github.com/awesome-windows11/windows11/releases/tag/99
-
 [Paint.NET](https://www.dotpdn.com/downloads/pdn.html)
 <br>
 [Snappy Driver Installer](https://sdi-tool.org/download/)
