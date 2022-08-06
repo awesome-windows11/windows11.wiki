@@ -1,6 +1,6 @@
 <a href="https://www.sordum.org/13075/url-disabler-v1-1"><img src="https://www.sordum.org/wp-content/uploads/2020/10/url_disabler_block_url.png" width="300"></a>
 
-<details><summary><b>🎨 Media</b></summary>
+<details><summary><b>🎨 Media (Video, Audio)</b></summary>
 
 Open `.ogg` file: https://apps.microsoft.com/store/detail/web-media-extensions/9N5TDP8VCMHS
 <br>
@@ -60,7 +60,7 @@ https://www.clickfix.cf
 https://www.softpedia.com/get/System/System-Miscellaneous/Left-Mouse-Button-Fix.shtml
 </details>
 
-<details><summary><b>🔐 Security (Virtual Drive ISO)</b></summary>
+<details><summary><b>🔐 Security (Virtual Drive, ISO)</b></summary>
 
  ### [<img width=20px src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Virtualbox_logo.png"></img> VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
