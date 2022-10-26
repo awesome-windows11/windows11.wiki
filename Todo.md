@@ -17,7 +17,9 @@ reg add "HKEY_LOCAL_MACHINE\SYSTEM\ControlSet001\Control\FeatureManagement\Overr
 
 reg add HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32 /ve /d "" /f
 
-
+- https://gist.github.com/zy26/13c64ded5fca64045495ac89f073df3b
+- https://gist.github.com/Espionage724/7d0cdd8c2ac09ec7cdfab85d62ff49e6
+- 
 ## Design
 https://www.elevenforum.com/t/add-icon-to-new-context-menu-entry.4574/
 <br>
