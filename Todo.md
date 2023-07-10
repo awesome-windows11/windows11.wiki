@@ -27,3 +27,5 @@ https://mega.nz/folder/hhFjRCyD#mpUfKXgrHijqTIdWmVmH3g
 
 ## Разного рода хлам
 simple disable key startup (использовали для информатики)
+
+hidden start (полезная компания)
