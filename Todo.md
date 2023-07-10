@@ -26,4 +26,7 @@ https://www.elevenforum.com/t/add-icon-to-new-context-menu-entry.4574/
 https://mega.nz/folder/hhFjRCyD#mpUfKXgrHijqTIdWmVmH3g
 
 ## Разного рода хлам
-simple disable key startup
+simple disable key startup (использовали для информатики)
+
+- [ ] 123
+- [ ] 123
