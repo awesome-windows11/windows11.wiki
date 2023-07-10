@@ -24,3 +24,6 @@ reg add HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\Inpro
 https://www.elevenforum.com/t/add-icon-to-new-context-menu-entry.4574/
 <br>
 https://mega.nz/folder/hhFjRCyD#mpUfKXgrHijqTIdWmVmH3g
+
+## Разного рода хлам
+simple disable key startup
