@@ -29,3 +29,5 @@ https://mega.nz/folder/hhFjRCyD#mpUfKXgrHijqTIdWmVmH3g
 simple disable key startup (использовали для информатики)
 
 hidden start (полезная компания)
+
+https://github.com/HotCakeX/Harden-Windows-Security
